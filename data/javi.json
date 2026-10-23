@@ -24,13 +24,13 @@
           "description": "LinkedIn profile"
         },
         {
-          "URL": "https://github.com/javierlopezdeancos",
+          "URL": "https://github.com/d3v3l0p3z",
           "type": "CodeRepository",
           "description": "Github profile",
           "name": "github"
         },
         {
-          "URL": "https://codeberg.org/javierlopezdeancos",
+          "URL": "https://codeberg.org/d3v3l0p3z",
           "type": "CodeRepository",
           "description": "Codeberg profile",
           "name": "codeberg"
@@ -631,7 +631,7 @@
         "details": {
           "name": "React Against The Machine",
           "description": "An declarative state machine to react.",
-          "URL": "https://github.com/javierlopezdeancos/react-against-the-machine",
+          "URL": "https://github.com/d3v3l0p3z/react-against-the-machine",
           "image": {
             "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/22/03/25/dbe2dfc4-fb7c-40e8-a5be-15858ce8f905_logo_small.jpeg",
             "alt": "logo_small.jpeg"
@@ -667,7 +667,7 @@
         "details": {
           "name": "Pedigri",
           "description": "Get [the one and only](https://www.youtube.com/watch?v=ZvMsp7s78Do) unique string to your component depending on their component tree channel",
-          "URL": "https://github.com/javierlopezdeancos/pedigri",
+          "URL": "https://github.com/d3v3l0p3z/pedigri",
           "image": {
             "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/22/03/25/a09a0bb9-c86a-4ee2-b06d-531bb562100e_pedigri.png",
             "alt": "pedigri.png"
@@ -696,7 +696,7 @@
         "details": {
           "name": "La Guagua",
           "description": "Another typescript bus event.",
-          "URL": "https://github.com/javierlopezdeancos/laguagua",
+          "URL": "https://github.com/d3v3l0p3z/laguagua",
           "image": {
             "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/22/03/25/0bb2aa16-db65-4778-81d5-552b949b1f1d_logo.jpeg",
             "alt": "logo.jpeg"
@@ -750,7 +750,7 @@
         "details": {
           "name": "higgsboson",
           "description": "Higgsboson class components is a set of classes to style core native components.",
-          "URL": "https://github.com/javierlopezdeancos/higgsboson",
+          "URL": "https://github.com/d3v3l0p3z/higgsboson",
           "image": {
             "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/22/07/26/68dfb7f2-7b6f-4a25-bdae-7343057a5605_logo-light.png",
             "alt": "logo-light.png"
